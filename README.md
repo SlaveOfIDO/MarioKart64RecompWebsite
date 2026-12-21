@@ -13,7 +13,7 @@ config.json  ->  fetch_mods.py  ->  mods.json  -> published to the `html` branch
 1. Mod sources are defined in [`config.json`](config.json).
 2. The [`update_mods.yml`](.github/workflows/update_mods.yml) GitHub Actions workflow runs [`fetch_mods.py`](fetch_mods.py) on an hourly cron (and on every push to `main`).
 3. The script fetches the latest release data from each source, extracts metadata and thumbnails from `.nrm` / `.zip` assets, and writes `mods.json`.
-4. The workflow commits the site files and the freshly generated `mods.json`, then force-pushes them to the `html` branch, which is what's served at [dk64recomp.com](https://dk64recomp.com).
+4. The workflow commits the site files and the freshly generated `mods.json`, then force-pushes them to the `html` branch, which is what's served at [mk64recomp.com](https://mk64recomp.com).
 ---
 
 ## Mod Registry Setup
@@ -66,12 +66,12 @@ Asset selection priority: `zip_containing_nrm` -> `nrm_file` -> any `.nrm` -> an
 
 **Thunderstore sources**
 
-| Field | Required | Description |
-|---|---|---|
-| `enabled` | No | Set to `false` to skip this source. Defaults to `true`. |
-| `community` | **Yes** | Thunderstore community slug (e.g. `dk64`). |
-| `game_id` | No | Game identifier to tag entries with. |
-| `filters.categories` | No | Allowlist of category names. Empty = all categories. |
+| Field | Required | Description                                                     |
+|---|---|-----------------------------------------------------------------|
+| `enabled` | No | Set to `false` to skip this source. Defaults to `true`.         |
+| `community` | **Yes** | Thunderstore community slug (e.g. `mk64`).                      |
+| `game_id` | No | Game identifier to tag entries with.                            |
+| `filters.categories` | No | Allowlist of category names. Empty = all categories.            |
 | `filters.namespaces` | No | Allowlist of package namespaces/owners. Empty = all namespaces. |
 
 Note: While we do have support for NSFW packages being loaded from thunderstore, as this will be the default discovery from the application, we will never allow it to be enabled here.
