@@ -22,6 +22,12 @@
       "repo": "SirDiabo/MK64RecompJesusTakeTheWheel",
       "nrm_file": "jesustakethewheel.nrm",
       "tags": ["accessibility", "qol", "casual"]
+    },
+    {
+      "enabled": true,
+      "repo": "seanturner026/mk64-200cc",
+      "nrm_file": "mk64_200cc.nrm",
+      "tags": ["feature"]
     }
   ],
   "manual_sources": [
