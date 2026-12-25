@@ -13,6 +13,12 @@
   "github_sources": [
     {
       "enabled": true,
+      "repo": "bowtiey/MK64-Restored-OST-Mod",
+      "zip_containing_nrm": "MK64_Restored_OST_Mod_v1.0.0.zip",
+      "tags": ["cosmetic"]
+    },
+    {
+      "enabled": true,
       "repo": "SirDiabo/MK64RecompFOVConfig",
       "nrm_file": "fov_config.nrm",
       "tags": ["accessibility", "qol"]
