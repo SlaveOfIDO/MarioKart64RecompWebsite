@@ -22,6 +22,36 @@
       "repo": "SirDiabo/MK64RecompJesusTakeTheWheel",
       "nrm_file": "jesustakethewheel.nrm",
       "tags": ["accessibility", "qol", "casual"]
+    },
+    {
+      "enabled": true,
+      "repo": "SrBananaMan/MK64RecompMods",
+      "nrm_file": "custom_item_rules.nrm",
+      "tags": ["accessibility", "qol"]
+    },
+    {
+      "enabled": true,
+      "repo": "SrBananaMan/MK64RecompMods",
+      "nrm_file": "lap_count_selection.nrm",
+      "tags": ["accessibility", "qol"]
+    },
+    {
+      "enabled": true,
+      "repo": "SrBananaMan/MK64RecompMods",
+      "nrm_file": "look_behind.nrm",
+      "tags": ["accessibility", "qol"]
+    },
+    {
+      "enabled": true,
+      "repo": "SrBananaMan/MK64RecompMods",
+      "nrm_file": "mirrored_mode.nrm",
+      "tags": ["accessibility", "qol"]
+    },
+    {
+      "enabled": true,
+      "repo": "SrBananaMan/MK64RecompMods",
+      "nrm_file": "quick_restart.nrm",
+      "tags": ["accessibility", "qol"]
     }
   ],
   "manual_sources": [
